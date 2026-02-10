@@ -1,0 +1,1 @@
+This project analyzes Electric Vehicle (EV) charging behavior using Exploratory Data Analysis (EDA). A synthetic dataset and interactive visualizations are used to identify patterns in charging duration, energy consumption, cost, and peak demand hours to support efficient infrastructure planning.
